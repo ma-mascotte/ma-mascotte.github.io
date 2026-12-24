@@ -69,6 +69,9 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend,.atelier label{padding:0
 .fort{flex:1;border:0;background:var(--encre);color:var(--papier);box-shadow:0 5px 0 var(--teinte);transition:transform .12s,box-shadow .12s}.fort:active{transform:translateY(4px);box-shadow:0 1px 0 var(--teinte)}
 .doux{border:2px solid var(--encre);background:var(--papier);font-size:.98rem;padding:6px 14px 8px}
 
+/* Les affiches gratuites avec la même mascotte. */
+.aussi{max-width:980px;margin:auto;padding:46px 20px 50px;display:grid;gap:18px}.aussi p{max-width:36em;color:#3f3b58;font-size:1.08rem;text-wrap:pretty}.aussi ul{list-style:none;margin:6px 0 4px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.aussi img{display:block;width:100%;height:auto;box-shadow:0 1px 2px rgba(23,21,46,.2),0 10px 22px -8px rgba(23,21,46,.35)}.aussi .fort{justify-self:start;flex:none;padding:13px 24px 16px}.aussi+.offre{margin-top:0}
+
 /* L'offre et les questions. */
 .offre{margin-top:46px;background:var(--encre);color:var(--papier);padding:44px 20px 46px}
 .offre .w{max-width:980px;margin:auto;display:grid;gap:26px;justify-items:center}
@@ -96,6 +99,7 @@ dialog h2{font-size:1.6rem;padding-right:52px}
   .offre{margin-top:0;padding:70px 34px}.offre .w{grid-template-columns:300px 1fr;gap:56px;align-items:center;justify-items:start}
 }
 @media (min-width:900px) and (max-width:1140px){#metiers{grid-template-columns:repeat(6,minmax(0,1fr))}#metiers button{font-size:.78rem}}
+@media (min-width:600px){.aussi ul{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media (min-width:600px) and (max-width:899px){.store i:nth-child(n+10){display:block}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -128,6 +132,7 @@ dialog h2{font-size:1.6rem;padding-right:52px}
 </main>
 </div>
 
+<section class="aussi" aria-labelledby="af"><h2 id="af">Elle sait aussi tenir ta vitrine</h2><p>Fermeture exceptionnelle, horaires, soldes, avis Google : 18 affiches gratuites à ton nom, avec elle dessus.</p><ul><li><a href="affiche-fermeture-exceptionnelle/" data-suit="affiche-fermeture-exceptionnelle/"><img src="a/affiches/affiche-fermeture-exceptionnelle.webp" width="360" height="509" loading="lazy" alt="Affiche « fermeture exceptionnelle » à imprimer"></a></li><li><a href="panneau-horaires-ouverture/" data-suit="panneau-horaires-ouverture/"><img src="a/affiches/panneau-horaires-ouverture.webp" width="360" height="509" loading="lazy" alt="Panneau horaires d'ouverture, à modifier et à imprimer"></a></li><li><a href="affiche-soldes/" data-suit="affiche-soldes/"><img src="a/affiches/affiche-soldes.webp" width="360" height="509" loading="lazy" alt="Affiche soldes à imprimer, hiver 2027"></a></li><li><a href="affiche-avis-google/" data-suit="affiche-avis-google/"><img src="a/affiches/affiche-avis-google.webp" width="360" height="509" loading="lazy" alt="Affiche avis Google avec ton QR code"></a></li><li><a href="panneau-ouvert-ferme/" data-suit="panneau-ouvert-ferme/"><img src="a/affiches/panneau-ouvert-ferme.webp" width="360" height="509" loading="lazy" alt="Panneau « ouvert / fermé » à imprimer"></a></li><li><a href="affiche-conges-annuels/" data-suit="affiche-conges-annuels/"><img src="a/affiches/affiche-conges-annuels.webp" width="360" height="509" loading="lazy" alt="Affiche de fermeture pour congés, à imprimer"></a></li></ul><a class="fort" href="affiches/" data-suit="affiches/">Voir les affiches à mon nom</a></section>
 <section class="offre" id="offre" aria-labelledby="oh"><div class="w">
 <video controls playsinline preload="none" poster="a/demo.jpg" src="a/demo.mp4" aria-label="Exemple : 17 secondes, une mascotte présente douze métiers"></video>
 <div class="t">
