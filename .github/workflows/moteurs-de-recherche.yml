@@ -1,0 +1,31 @@
+# Prévient Bing, Ecosia, DuckDuckGo et les autres (protocole IndexNow) dès qu'une page change. Google lit sitemap.xml tout seul.
+name: Prévenir les moteurs de recherche
+on:
+  push:
+    branches: [main]
+    paths: ['**/*.html', 'index.html']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Envoyer la liste des pages
+        env:
+          CLE: be449be0cc39d527c399282a336a0d9c
+          SITE: https://ma-mascotte.github.io
+          TOUT: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          sed -n 's|.*<loc>\([^<]*\)</loc>.*|\1|p' <(sed 's|</loc>|</loc>\n|g' sitemap.xml) > plan.txt
+          if [ "$TOUT" = true ] || ! git rev-parse -q --verify HEAD^ > /dev/null; then cp plan.txt pages.txt
+          else git diff --name-only --diff-filter=AM HEAD^ HEAD -- '*.html' | sed "s|index.html$||; s|^|$SITE/|" | grep -xFf - plan.txt > pages.txt || true; fi
+          cat pages.txt
+          if [ ! -s pages.txt ]; then echo "Rien de nouveau dans le plan du site."; exit 0; fi
+          for i in $(seq 20); do [ "$(curl -s "$SITE/$CLE.txt")" = "$CLE" ] && break; sleep 15; done
+          jq -Rn --arg cle "$CLE" --arg site "$SITE" '{host: ($site | sub("https://"; "")), key: $cle, keyLocation: ($site + "/" + $cle + ".txt"), urlList: [inputs]}' pages.txt > corps.json
+          curl -sS --fail-with-body -w '\nRéponse : %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @corps.json https://api.indexnow.org/indexnow
