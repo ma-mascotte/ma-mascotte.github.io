@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Kit vitrine : 20 affiches et cartes au nom de ton commerce</title>
+<meta name="description" content="Horaires, soldes, congés, ouvert, fermé, fidélité, bons cadeaux… Vingt créations déjà dessinées à ton nom, avec ta mascotte 3D. Tu les vois avant de payer. 19 €, une seule fois.">
+<link rel="canonical" href="https://ma-mascotte.github.io/kit/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://ma-mascotte.github.io/kit/">
+<meta property="og:title" content="Toute ta vitrine à ton nom">
+<meta property="og:description" content="Horaires, soldes, congés, ouvert, fermé, fidélité, bons cadeaux… Vingt créations déjà dessinées à ton nom, avec ta mascotte 3D. Tu les vois avant de payer. 19 €, une seule fois.">
+<meta property="og:image" content="https://ma-mascotte.github.io/a/partage-kit.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../a/icone.png">
+<link rel="preload" href="../a/brico-800.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Machine à mascottes","item":"https://ma-mascotte.github.io/"},{"@type":"ListItem","position":2,"name":"Kit vitrine","item":"https://ma-mascotte.github.io/kit/"}]},{"@type":"Product","name":"Kit vitrine","url":"https://ma-mascotte.github.io/kit/","description":"Horaires, soldes, congés, ouvert, fermé, fidélité, bons cadeaux… Vingt créations déjà dessinées à ton nom, avec ta mascotte 3D. Tu les vois avant de payer. 19 €, une seule fois.","image":"https://ma-mascotte.github.io/a/partage-kit.jpg","brand":{"@type":"Brand","name":"Automatisation TPE"},"offers":{"@type":"Offer","url":"https://ma-mascotte.github.io/kit/","price":"19.00","priceCurrency":"EUR","availability":"https://schema.org/InStock"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Et les affiches gratuites ?","acceptedAnswer":{"@type":"Answer","text":"Elles se prennent une par une et portent une petite ligne en bas. Le kit donne tout d'un coup, sans cette ligne, avec les images pour tes réseaux et la mascotte sans fond."}},{"@type":"Question","name":"Il me faut un logiciel ?","acceptedAnswer":{"@type":"Answer","text":"Non. Tu ouvres le PDF et tu imprimes. Une boutique de photocopies ou un imprimeur en ligne peut aussi s'en charger."}},{"@type":"Question","name":"Je peux corriger après avoir payé ?","acceptedAnswer":{"@type":"Answer","text":"Oui, autant de fois que tu veux : le nom, les horaires, les dates, la couleur, et même le métier. Tu reviens sur la page et tu télécharges à nouveau."}},{"@type":"Question","name":"Où vont mes informations ?","acceptedAnswer":{"@type":"Answer","text":"Tes textes, ton code Wi-Fi et ton téléphone restent dans ton navigateur. Les affiches se fabriquent sur ton appareil."}},{"@type":"Question","name":"La mascotte est à moi ?","acceptedAnswer":{"@type":"Answer","text":"Tu peux l'utiliser partout pour ton commerce, publicité comprise. Une seule limite : ne la dépose pas comme marque, car d'autres commerces utilisent le même personnage avec leur nom à eux."}}]}]}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Brico;font-weight:500;font-display:swap;src:url(../a/brico-500.woff2) format("woff2")}
+@font-face{font-family:Brico;font-weight:700;font-display:swap;src:url(../a/brico-700.woff2) format("woff2")}
+@font-face{font-family:Brico;font-weight:800;font-display:swap;src:url(../a/brico-800.woff2) format("woff2")}
+:root{color-scheme:light;--encre:#17152e;--papier:#fffaf0;--creme:#fff4dc;--sable:#f3ead9;--trait:#ddd0b8;--gris:#625d7a;--nuit:#1f2056;--jaune:#ffd23f;--fond:#b9adff;--teinte:#dc9a3c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papier);color:var(--encre);font:500 17px/1.5 Brico,system-ui,sans-serif;-webkit-text-size-adjust:100%;overflow-x:clip}
+button,input{font:inherit;color:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:3px solid #5b57c8;outline-offset:3px}
+h1,h2{font-weight:800;letter-spacing:-.03em;line-height:1;margin:0;text-wrap:balance}h2{font-size:clamp(1.9rem,7.4vw,3rem)}
+p{margin:0}[hidden]{display:none!important}
+
+/* Les réglages : métier, nom, couleur, champs d'une affiche. */
+fieldset{border:0;margin:0;padding:0;min-width:0}legend,label{padding:0;margin-bottom:8px;font-weight:800;font-size:1.12rem;letter-spacing:-.01em;display:block}
+#metiers{display:grid;grid-auto-flow:column;grid-template-rows:auto auto;grid-auto-columns:84px;gap:8px;overflow-x:auto;margin:0 -20px;padding:3px 20px 8px;scrollbar-width:none}#metiers::-webkit-scrollbar{display:none}
+#metiers button{display:grid;justify-items:center;gap:1px;padding:5px 2px 8px;border:2px solid transparent;border-radius:16px;background:var(--sable);font-weight:700;font-size:.8rem;line-height:1.15;white-space:nowrap}
+#metiers i{width:60px;height:70px;background:url(../a/vignettes.webp) 0 0/800% 300%}#metiers button[aria-pressed=true]{background:var(--fond);border-color:var(--encre)}
+input{width:100%;border:2px solid var(--trait);border-radius:16px;background:#fff;padding:12px 15px 13px;font-weight:700;font-size:1.08rem}input:focus{border-color:var(--encre);outline:0}#nom{text-transform:uppercase}
+.deux{display:grid;gap:20px}
+#couleurs{display:flex;flex-wrap:wrap;gap:9px}#couleurs button{width:44px;height:44px;border:0;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(23,21,46,.14)}#couleurs .origine{width:auto;border-radius:22px;padding:0 16px 2px;background:var(--sable);font-weight:700;font-size:.95rem}#couleurs button[aria-pressed=true]{box-shadow:0 0 0 3px var(--papier),0 0 0 6px var(--encre)}
+#champs label{margin:14px 0 6px;font-size:1rem}#champs label:first-child{margin-top:0}#champs .aide{margin-top:7px;font-size:.92rem;color:var(--gris)}#champs input{padding:10px 13px 11px}.heures{display:grid;gap:7px}#champs .heures label{display:grid;grid-template-columns:92px 1fr;align-items:center;margin:0;font-weight:700}.heures input{font-size:1rem}.tarifs{display:grid;gap:7px;margin-top:12px}.tarifs div{display:grid;grid-template-columns:1fr 92px;gap:7px}.tarifs input{font-size:1rem}
+
+/* Les boutons, les questions, le pied de page. */
+.fort,.doux{min-height:54px;border-radius:17px;font-weight:800;font-size:1.12rem;padding:10px 22px 13px;text-align:center;text-decoration:none}
+.fort{border:0;background:var(--encre);color:var(--papier);box-shadow:0 5px 0 var(--teinte);transition:transform .12s,box-shadow .12s}.fort:active{transform:translateY(4px);box-shadow:0 1px 0 var(--teinte)}.fort:disabled{opacity:.75}
+.jaune{background:var(--jaune);color:var(--encre);box-shadow:0 5px 0 #c99a10;font-size:1.25rem;padding:14px 28px 17px}.jaune:active{box-shadow:0 1px 0 #c99a10}
+.doux{border:2px solid var(--encre);background:var(--papier);font-size:1rem;padding:8px 16px 10px}
+.questions{max-width:760px;margin:auto;padding:46px 20px 20px}.questions h2{margin-bottom:14px}details{border-top:2px solid var(--trait);padding:14px 0}summary{cursor:pointer;font-weight:800;font-size:1.12rem;letter-spacing:-.01em}details p{margin-top:8px;max-width:62ch;color:#3f3b58}details a{color:inherit;text-underline-offset:3px}
+.pied{max-width:760px;margin:auto;padding:22px 20px 110px;border-top:2px solid var(--trait);color:var(--gris);font-size:.95rem;display:grid;gap:8px}.pied a{color:var(--encre)}
+#champs .coche{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;margin:18px 0 0;font-weight:500;font-size:1rem;line-height:1.4;cursor:pointer}#champs .coche input{width:26px;height:26px;margin:0;padding:0;accent-color:var(--encre)}#champs .coche+.aide{margin-left:38px}#champs .coche+.aide a{color:var(--encre);font-weight:700}
+
+/* La rue : le ciel, puis la boutique au nom du commerce. La nuit tombe quand on retourne la pancarte. */
+.rue{background:var(--fond);color:var(--encre);transition:background-color .6s,color .6s;overflow:hidden}
+.nuit .rue{background:var(--nuit);color:var(--creme)}
+.rue .w{max-width:1120px;margin:auto;padding:14px 20px 0}
+.retour{display:inline-block;padding:8px 0;color:inherit;font-weight:700;font-size:.95rem;text-underline-offset:3px}
+.rue h1{font-size:clamp(2.5rem,11.4vw,5rem);margin-top:8px}.rue .sous{margin-top:12px;font-size:1.12rem;line-height:1.4;max-width:30em;text-wrap:pretty}
+.boutique{position:relative;margin:26px auto 0;width:min(100%,860px);color:var(--encre)}
+.boutique::after{content:"";position:absolute;left:-100vw;right:-100vw;bottom:0;height:26px;background:#8c86a8}.nuit .boutique::after{background:#12123a}
+#fronton{position:relative;z-index:3;background:var(--encre);color:var(--papier);border-radius:14px 14px 0 0;margin:0 10px;padding:8px 16px 11px;text-align:center;font-weight:800;font-size:clamp(1.5rem,7.6vw,3rem);line-height:1.1;letter-spacing:-.02em;white-space:nowrap;overflow:hidden}
+.nuit #fronton{text-shadow:0 0 14px rgba(255,210,63,.75);color:var(--jaune)}
+:root{--store:clamp(44px,9vw,78px)}
+.store{position:relative;z-index:2;height:var(--store);display:flex;filter:drop-shadow(0 6px 5px rgba(23,21,46,.26))}
+.store i{flex:1;background:var(--papier);border-radius:0 0 999px 999px}.store i:nth-child(odd){background:var(--teinte);transition:background-color .35s}
+.facade{position:relative;margin:calc(var(--store) * -.75) 10px 0;height:calc(clamp(270px,66vw,450px) + var(--store) * .75);background:#fff;border:10px solid var(--encre);border-bottom:0;display:grid;grid-template-columns:minmax(0,1fr) 34%;gap:0}
+.vitre{position:relative;background:linear-gradient(#fff4dc,#ffe6b0);border-right:10px solid var(--encre);overflow:hidden;transition:background .6s}
+.nuit .vitre{background:linear-gradient(#2b2c6e,#3a3580)}
+.vitre::before{content:"";position:absolute;left:0;right:0;bottom:0;height:19%;background:var(--encre);opacity:.92}
+#mascotte{position:absolute;left:50%;bottom:11%;height:62%;transform:translateX(-50%);max-width:none;transform-origin:50% 100%}
+.colle{position:absolute;z-index:1;top:22%;width:27%;padding:0;border:0;background:none;box-shadow:0 5px 12px rgba(23,21,46,.28);transition:transform .2s}.colle canvas{display:block;width:100%;height:auto}.colle::before{content:"";position:absolute;z-index:1;top:-8px;left:50%;width:34px;height:16px;margin-left:-17px;background:rgba(255,255,255,.72);transform:rotate(-3deg)}
+.colle.a{left:4%;transform:rotate(-4deg)}.colle.b{right:4%;transform:rotate(3deg)}.colle:hover{transform:scale(1.05)}
+#porte{position:relative;border:0;padding:0;background:linear-gradient(105deg,#d9ecf7 0 38%,#f4fbff 38% 52%,#d9ecf7 52%);perspective:900px;transition:background .6s}.nuit #porte{background:linear-gradient(105deg,#20215a 0 38%,#2c2d70 38% 52%,#20215a 52%)}
+#porte::before{content:"";position:absolute;left:0;right:0;bottom:0;height:19%;background:var(--teinte);border-top:10px solid var(--encre)}
+#porte::after{content:"";position:absolute;left:10px;top:52%;width:9px;height:64px;border-radius:9px;background:var(--encre)}
+.pancarte{position:absolute;left:50%;top:27%;width:64%;aspect-ratio:2480/3508;margin-left:-32%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.4,.5,1)}
+.pancarte canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:6px;box-shadow:0 6px 12px rgba(23,21,46,.3);-webkit-backface-visibility:hidden;backface-visibility:hidden}.pancarte canvas+canvas{transform:rotateY(180deg)}.nuit .pancarte{transform:rotateY(180deg)}
+.fil{position:absolute;left:50%;top:13%;width:46%;height:15%;margin-left:-23%;border:3px solid var(--encre);border-bottom:0;clip-path:polygon(50% 0,100% 100%,94% 100%,50% 12%,6% 100%,0 100%);background:var(--encre)}
+.astuce{position:relative;z-index:1;text-align:center;font-weight:700;font-size:.95rem;padding:12px 20px 14px;background:var(--encre);color:var(--papier)}
+.prete #mascotte{animation:vie 3.4s ease-in-out infinite}@keyframes vie{50%{transform:translateX(-50%) scale(1.012,.985)}}
+
+/* Les réglages. */
+.atelier{max-width:1120px;margin:auto;padding:26px 20px 6px;display:grid;gap:20px}
+/* Les pièces, posées sur l'établi. */
+.etabli{padding:40px 20px 50px;max-width:1120px;margin:auto}.etabli>p{margin:12px 0 24px;max-width:44em;color:#3f3b58}
+#pieces{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px;align-items:start}
+#pieces button{display:block;width:100%;padding:0;border:0;background:none;text-align:left}#pieces canvas{display:block;width:100%;height:auto;margin-bottom:11px;box-shadow:0 1px 2px rgba(23,21,46,.2),0 10px 22px -8px rgba(23,21,46,.35);transition:transform .18s}#pieces button:hover canvas{transform:translateY(-4px) rotate(-.6deg)}
+#pieces b{display:block;font-weight:800;font-size:1.08rem;line-height:1.2;letter-spacing:-.01em}#pieces span{display:block;font-size:.92rem;color:var(--gris);line-height:1.3;margin-top:2px}
+#pieces .plate{grid-column:1/-1}.poses{display:flex;gap:2%;align-items:flex-end;justify-content:space-between;padding:18px 3% 0;border-radius:20px;background:repeating-conic-gradient(#efe6d5 0 25%,#fffdf8 0 50%) 0 0/26px 26px;margin-bottom:11px;overflow:hidden}#pieces .poses canvas{width:auto;max-width:15%;box-shadow:none;margin-bottom:14px}
+
+/* L'achat. */
+.offre{background:var(--encre);color:var(--papier);padding:46px 20px 54px}.offre .w{max-width:1000px;margin:auto;display:grid;gap:26px}
+.offre h2{font-size:clamp(2.2rem,9vw,3.8rem)}.offre p,.offre li{color:#d9d5ea;text-wrap:pretty}.offre ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}.offre li{padding-left:28px;position:relative}.offre li::before{content:"";position:absolute;left:0;top:.42em;width:14px;height:14px;border-radius:50%;background:var(--jaune)}
+.offre .petit{font-size:.95rem}.offre .petit a{color:inherit}#refus{background:#ffd6d0;color:#5a1208;border-radius:16px;padding:14px 18px;margin-bottom:22px}
+.clauses{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px;max-width:46em}.clauses li{line-height:1.5;text-wrap:pretty}.clauses a{color:inherit}#suite{margin-top:12px}
+progress{display:block;width:100%;height:14px;margin-top:20px;border:0;border-radius:9px;background:#322f55;overflow:hidden;accent-color:var(--jaune)}progress::-webkit-progress-bar{background:#322f55}progress::-webkit-progress-value{background:var(--jaune);transition:width .3s}#etat{margin-top:12px;min-height:1.5em;font-weight:700;color:var(--papier)}
+#barre{position:fixed;z-index:5;left:0;right:0;bottom:0;padding:12px 20px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(rgba(255,250,240,0),var(--papier) 26%);display:grid}
+
+/* Une pièce en grand. */
+dialog{border:0;border-radius:26px;padding:20px;width:min(94vw,860px);max-height:94svh;background:var(--papier);color:var(--encre)}dialog::backdrop{background:rgba(23,21,46,.72)}dialog h2{font-size:1.7rem;padding-right:52px}
+#fermer{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:var(--sable);font-weight:800;font-size:1.2rem;line-height:1}
+.grand{display:grid;gap:18px;margin-top:14px}#apercu{display:block;margin:auto;max-width:100%;max-height:52svh;border-radius:10px;box-shadow:0 1px 2px rgba(23,21,46,.2),0 12px 26px -10px rgba(23,21,46,.4)}
+.rang{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}#fait{font-weight:700;margin-top:10px;min-height:1.5em}
+
+@media (min-width:700px){
+  .rue .w{padding:20px 34px 0}#pieces{grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 24px}
+  .atelier{padding:34px 34px 6px}#metiers{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-columns:auto;margin:0;padding:0;overflow:visible;gap:6px}#metiers button{font-size:clamp(.64rem,.88vw,.8rem);letter-spacing:-.02em;border-radius:14px;padding:5px 0 8px}#metiers i{width:min(100%,60px);height:auto;aspect-ratio:200/235}
+  .deux{grid-template-columns:1fr 1.5fr}.etabli{padding:52px 34px 64px}.offre{padding:70px 34px 76px}.offre .w{grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}.grand{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}#apercu{max-height:72svh}#barre{display:none}.pied{padding-bottom:44px}
+}
+@media (min-width:700px) and (max-width:1000px){#metiers{grid-template-columns:repeat(8,minmax(0,1fr))}#metiers button{font-size:.78rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<section class="rue"><div class="w">
+<a class="retour" href="../">Retour à la machine à mascottes</a>
+<h1>Toute ta vitrine à ton nom</h1>
+<p class="sous">Vingt affiches, cartes et images avec ta mascotte, déjà dessinées. Tu changes les textes, tu imprimes.</p>
+<div class="boutique">
+<p id="fronton"></p>
+<div class="store" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="facade">
+<div class="vitre"><button type="button" class="colle a" aria-label="Voir l'affiche promotion"><canvas id="colle1"></canvas></button><button type="button" class="colle b" aria-label="Voir l'affiche des horaires"><canvas id="colle2"></canvas></button><canvas id="mascotte" role="img"></canvas></div>
+<button type="button" id="porte" aria-pressed="false" aria-label="Retourner la pancarte : ouvert ou fermé"><span class="fil"></span><span class="pancarte"><canvas id="pancarte1"></canvas><canvas id="pancarte2"></canvas></span></button>
+</div>
+</div></div>
+<p class="astuce" id="attente">Elle arrive…</p>
+<p class="astuce">Retourne la pancarte pour fermer la boutique.</p>
+</section>
+
+<main class="atelier">
+<fieldset><legend>Ton métier</legend><div id="metiers"></div></fieldset>
+<div class="deux"><div><label for="nom">Le nom de ton commerce</label><input id="nom" maxlength="22" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done"></div>
+<div><label for="phrase">Ce que ta mascotte dit à tes clients</label><input id="phrase" maxlength="70" autocomplete="off" enterkeyhint="done"></div></div>
+<fieldset><legend>Sa couleur</legend><div id="couleurs"></div></fieldset>
+</main>
+
+<section class="etabli" aria-labelledby="eh"><h2 id="eh">Ton kit, pièce par pièce</h2><p>Touche une pièce pour la voir en grand et changer ce qui est écrit dessus : tes horaires, tes congés, ta promo. Le panneau d'horaires porte un QR code : on le scanne, ta mascotte dit si c'est ouvert.</p><ul id="pieces"></ul></section>
+
+<section class="offre" id="offre"><div class="w" id="achat">
+<div><p id="refus" hidden>Je ne retrouve pas ce paiement. Écris-moi avec ton reçu : tchac.automatisation@gmail.com.</p><h2>19 €, une seule fois</h2><p style="margin:16px 0 26px;font-size:1.12rem">Tu paies, le kit s'ouvre et tu télécharges tout de suite.</p><button type="button" class="fort jaune payer">Débloquer mon kit</button><p id="bientot"><b>Bientôt disponible.</b></p><p class="petit" style="margin-top:20px">Toutes taxes comprises, sans abonnement. Carte, Apple Pay ou Google Pay : le paiement et la facture passent par Link, un service de Stripe. Pas convaincu ? Tu as 14 jours pour être remboursé. <a href="#conditions">Conditions de vente</a></p></div>
+<ul><li>Un PDF A4 prêt à imprimer, que ton imprimeur peut agrandir en A3</li><li>Rien d'autre que ton nom en bas : pas de petite ligne comme sur les affiches gratuites</li><li>Chaque affiche en image, une story, la photo de profil et la bannière</li><li>Une affiche libre, pour écrire ce que tu veux toute l'année</li><li>Six poses de ta mascotte sans fond, pour ton menu ou ton site</li><li>Les textes se changent quand tu veux, sans repayer</li></ul>
+</div>
+<div class="w" id="paye" hidden>
+<div><h2>Ton kit est ouvert</h2><p style="margin:16px 0 26px;font-size:1.12rem">Vérifie les textes en touchant chaque pièce, puis prends tout d'un coup.</p><button type="button" class="fort jaune" id="prendre">Tout télécharger</button><progress id="jauge" max="1" value="0" hidden></progress><p id="etat" role="status"></p><p class="petit" id="suite" hidden>Elle peut aussi prendre la parole : je la fais jouer dans <a href="https://comeup.com/fr/service/576418/creer-une-video-animee-avec-une-mascotte-3d-a-votre-nom-pour-vos-reseaux-sociaux" target="_blank" rel="noopener">une vidéo de 15 secondes à ton nom</a>, 33,06 € sur ComeUp.</p></div>
+<ul><li>Garde l'adresse de cette page : elle rouvre ton kit, même sur un autre appareil</li><li>Imprime le PDF en « Taille réelle », sur papier épais pour les cartes</li><li>Tes congés ou ta promo changent ? Reviens, corrige et reprends le fichier</li></ul>
+</div></section>
+
+<section class="questions" aria-labelledby="qh"><h2 id="qh">Avant de te décider</h2>
+<details><summary>Et les affiches gratuites ?</summary><p>Elles se prennent <a href="../affiches/">une par une</a> et portent une petite ligne en bas. Le kit donne tout d'un coup, sans cette ligne, avec les images pour tes réseaux et la mascotte sans fond.</p></details>
+<details><summary>Il me faut un logiciel ?</summary><p>Non. Tu ouvres le PDF et tu imprimes. Une boutique de photocopies ou un imprimeur en ligne peut aussi s'en charger.</p></details>
+<details><summary>Je peux corriger après avoir payé ?</summary><p>Oui, autant de fois que tu veux : le nom, les horaires, les dates, la couleur, et même le métier. Tu reviens sur la page et tu télécharges à nouveau.</p></details>
+<details><summary>Où vont mes informations ?</summary><p>Tes textes, ton code Wi-Fi et ton téléphone restent dans ton navigateur. Les affiches se fabriquent sur ton appareil.</p></details>
+<details><summary>La mascotte est à moi ?</summary><p>Tu peux l'utiliser partout pour ton commerce, publicité comprise. Une seule limite : ne la dépose pas comme marque, car d'autres commerces utilisent le même personnage avec leur nom à eux.</p></details>
+</section>
+<section class="questions" id="conditions" aria-labelledby="ch"><h2 id="ch">Conditions de vente</h2>
+<ul class="clauses"><li><b>Ce que tu achètes.</b> Ton kit vitrine : vingt créations au nom de ton commerce, six poses de ta mascotte, en PDF et en images. Tout se télécharge, rien ne part par la poste.</li>
+<li><b>Le prix.</b> 19 € toutes taxes comprises, une seule fois.</li>
+<li><b>Le paiement.</b> Il passe par Link, un service de Stripe, qui t'envoie le reçu et la facture. Je ne vois jamais ton numéro de carte.</li>
+<li><b>La livraison.</b> Le kit s'ouvre sur cette page dès que le paiement est accepté.</li>
+<li><b>Le remboursement.</b> Écris à <a href="mailto:tchac.automatisation@gmail.com">tchac.automatisation@gmail.com</a> dans les 14 jours, avec ton reçu. Je te rembourse sans te demander pourquoi.</li>
+<li><b>Ce que tu peux en faire.</b> Imprimer et publier tes créations autant que tu veux pour ton commerce. Tu ne peux ni revendre le kit, ni déposer la mascotte comme marque.</li>
+<li><b>Un souci ?</b> Un fichier qui ne s'ouvre pas, un texte qui déborde : la même adresse, réponse sous deux jours ouvrés.</li></ul></section>
+<footer class="pied"><p>Outil d'Automatisation TPE. Aucun cookie, aucune donnée envoyée avant le paiement. <a href="https://ple07.github.io/factures-impayees/mentions-legales.html" rel="nofollow">Mentions légales</a></p></footer>
+<div id="barre" hidden><button type="button" class="fort payer">Débloquer mon kit, 19 €</button></div>
+
+<dialog id="boite" aria-labelledby="titre"><h2 id="titre"></h2><button type="button" id="fermer" aria-label="Fermer">✕</button><div class="grand"><canvas id="apercu"></canvas><div><div id="champs"></div><div class="rang"><button type="button" class="fort payer" id="debloquer">Débloquer mon kit, 19 €</button><button type="button" class="fort" id="garderpdf">Enregistrer le PDF</button><button type="button" class="doux" id="garderimage">Enregistrer l'image</button></div><p id="fait" role="status"></p></div></div></dialog>
+<script defer src="../a/kit.js"></script>
+</body>
+</html>
