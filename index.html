@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Créer la mascotte de ton commerce, gratuit et en 10 secondes</title>
+<meta name="description" content="Boulanger, plombier, coiffeur, garage… Choisis ton métier, écris ton nom et repars avec l'image de ta mascotte 3D, prête à publier. Gratuit, sans compte.">
+<link rel="canonical" href="https://ma-mascotte.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://ma-mascotte.github.io/">
+<meta property="og:title" content="Donne une tête à ta boîte">
+<meta property="og:description" content="Boulanger, plombier, coiffeur, garage… Choisis ton métier, écris ton nom et repars avec l'image de ta mascotte 3D, prête à publier. Gratuit, sans compte.">
+<meta property="og:image" content="https://ma-mascotte.github.io/a/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="a/icone.png">
+<link rel="preload" href="a/brico-800.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"La machine à mascottes","url":"https://ma-mascotte.github.io/","description":"Boulanger, plombier, coiffeur, garage… Choisis ton métier, écris ton nom et repars avec l'image de ta mascotte 3D, prête à publier. Gratuit, sans compte.","applicationCategory":"DesignApplication","operatingSystem":"Tous","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","name":"Automatisation TPE"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"C'est vraiment gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Tu enregistres autant d'images que tu veux, sans compte ni carte bancaire. Une petite ligne en bas de l'image dit où trouver la machine ; elle n'apparaît pas sur la version sans fond."}},{"@type":"Question","name":"Je peux m'en servir pour mon commerce ?","acceptedAnswer":{"@type":"Answer","text":"Oui : réseaux sociaux, site, menu, affiche, carte de visite, publicité payante. Une seule limite : ne la dépose pas comme marque, car d'autres commerces utilisent le même personnage avec leur nom à eux."}},{"@type":"Question","name":"Où vont mes informations ?","acceptedAnswer":{"@type":"Answer","text":"Nulle part. L'image se fabrique dans ton navigateur, et ni ton nom ni ta phrase ne sont envoyés. Si tu copies le lien de ta mascotte, ils sont écrits dedans : ceux qui ont le lien les voient."}},{"@type":"Question","name":"Mon métier n'est pas dans la liste","acceptedAnswer":{"@type":"Answer","text":"Prends la mascotte qui s'en approche et change sa couleur, son nom et sa phrase. Pour un poisson, une guitare ou un vélo, je peux la fabriquer avec la vidéo."}}]}]}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Brico;font-weight:500;font-display:swap;src:url(a/brico-500.woff2) format("woff2")}
+@font-face{font-family:Brico;font-weight:700;font-display:swap;src:url(a/brico-700.woff2) format("woff2")}
+@font-face{font-family:Brico;font-weight:800;font-display:swap;src:url(a/brico-800.woff2) format("woff2")}
+:root{color-scheme:light;--encre:#17152e;--papier:#fffaf0;--creme:#fff4dc;--sable:#f3ead9;--trait:#ddd0b8;--gris:#625d7a;--fond:#b9adff;--teinte:#dc9a3c;--store:46px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papier);color:var(--encre);font:500 17px/1.5 Brico,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:3px solid #5b57c8;outline-offset:3px}
+h1,h2{font-weight:800;letter-spacing:-.03em;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.9rem,7.4vw,3rem)}
+p{margin:0}
+[hidden]{display:none!important}
+
+/* La boutique : enseigne, store, vitrine, rebord. La couleur du store est celle de la mascotte. */
+.enseigne{background:var(--encre);color:var(--papier);padding:17px 20px 15px}
+.enseigne h1{font-size:clamp(2rem,9.6vw,3.7rem)}
+.enseigne p{margin-top:8px;line-height:1.4;color:#cdc9e2;max-width:34em;text-wrap:pretty}
+.vitrine{position:relative;background:var(--fond);height:clamp(310px,43svh,520px);overflow:hidden;transition:background-color .35s}
+.store{position:absolute;inset:0 0 auto;height:var(--store);z-index:2;display:flex;filter:drop-shadow(0 5px 5px rgba(23,21,46,.22));pointer-events:none}
+.store i{flex:1;background:var(--papier);border-radius:0 0 999px 999px}.store i:nth-child(odd){background:var(--teinte);transition:background-color .35s}.store i:nth-child(n+10){display:none}
+#scene{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}#scene:active{cursor:grabbing}
+#bulle{position:absolute;z-index:1;top:calc(var(--store) + 18px);left:50%;transform:translateX(-50%);width:max-content;max-width:min(84%,380px);padding:9px 18px 11px;border-radius:20px;background:#fff;font-weight:800;font-size:clamp(1.05rem,4.9vw,1.4rem);line-height:1.12;text-align:center;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:anywhere;pointer-events:none}
+#bulle::after{content:"";position:absolute;left:50%;bottom:-14px;width:28px;height:16px;background:#fff;clip-path:polygon(0 0,100% 0,72% 100%)}
+.vitrine .coin{position:absolute;z-index:2;bottom:12px;border:0;border-radius:999px;background:rgba(255,250,240,.92);padding:9px 15px 10px;min-height:44px;font-weight:700;font-size:.95rem}
+#parler{left:12px}#hasard{right:12px}
+#attente{position:absolute;inset:0;display:grid;place-content:center;padding:20px;text-align:center;font-weight:700}
+.rebord{background:var(--encre);padding:11px 20px 0;border-bottom:10px solid var(--teinte);transition:border-color .35s}
+.rebord label{display:block;color:#cdc9e2;font-weight:700;font-size:.95rem;margin-bottom:6px}
+#nom{display:block;width:100%;border:0;border-radius:18px;background:var(--creme);padding:7px 14px 10px;margin-bottom:13px;text-align:center;text-transform:uppercase;font-weight:800;font-size:clamp(1.5rem,7.5vw,2.1rem);line-height:1.15;letter-spacing:-.01em}
+
+/* L'atelier : les réglages. */
+.atelier{padding:16px 20px 0;display:grid;gap:22px}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend,.atelier label{padding:0;margin-bottom:9px;font-weight:800;font-size:1.12rem;letter-spacing:-.01em;display:block}
+#metiers{display:grid;grid-auto-flow:column;grid-template-rows:auto auto;grid-auto-columns:84px;gap:8px;overflow-x:auto;margin:0 -20px;padding:3px 20px 8px;scrollbar-width:none}#metiers::-webkit-scrollbar{display:none}
+#metiers button{display:grid;justify-items:center;gap:1px;padding:5px 2px 8px;border:2px solid transparent;border-radius:16px;background:var(--sable);font-weight:700;font-size:.8rem;line-height:1.15;white-space:nowrap}
+#metiers i{width:60px;height:70px;background:url(a/vignettes.webp) 0 0/800% 300%}
+#metiers button[aria-pressed=true]{background:var(--fond);border-color:var(--encre)}
+#phrase{width:100%;border:2px solid var(--trait);border-radius:16px;background:#fff;padding:12px 15px 13px;font-weight:700;font-size:1.08rem}#phrase:focus{border-color:var(--encre);outline:0}
+#couleurs{display:flex;flex-wrap:wrap;gap:9px}
+#couleurs button{width:44px;height:44px;border:0;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(23,21,46,.14)}
+#couleurs .origine{width:auto;border-radius:22px;padding:0 16px 2px;background:var(--sable);font-weight:700;font-size:.95rem}
+#couleurs button[aria-pressed=true]{box-shadow:0 0 0 3px var(--papier),0 0 0 6px var(--encre)}
+.choix{display:flex;flex-wrap:wrap;gap:8px}
+.choix button{min-height:44px;border:2px solid var(--trait);border-radius:14px;background:#fff;padding:7px 15px 9px;font-weight:700;font-size:.98rem}
+.choix button[aria-pressed=true]{background:var(--encre);border-color:var(--encre);color:var(--papier)}
+.prendre{position:sticky;bottom:0;z-index:3;display:flex;gap:10px;margin:0 -20px;padding:12px 20px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(rgba(255,250,240,0),var(--papier) 26%)}
+.fort,.doux{min-height:54px;border-radius:17px;font-weight:800;font-size:1.12rem;padding:8px 20px 11px;text-align:center;text-decoration:none}
+.fort{flex:1;border:0;background:var(--encre);color:var(--papier);box-shadow:0 5px 0 var(--teinte);transition:transform .12s,box-shadow .12s}.fort:active{transform:translateY(4px);box-shadow:0 1px 0 var(--teinte)}
+.doux{border:2px solid var(--encre);background:var(--papier);font-size:.98rem;padding:6px 14px 8px}
+
+/* L'offre et les questions. */
+.offre{margin-top:46px;background:var(--encre);color:var(--papier);padding:44px 20px 46px}
+.offre .w{max-width:980px;margin:auto;display:grid;gap:26px;justify-items:center}
+.offre video{width:min(100%,290px);aspect-ratio:9/16;border-radius:26px;background:#2b2850;display:block}
+.offre .t{display:grid;gap:16px;max-width:31em}.offre p,.offre li{color:#d9d5ea;text-wrap:pretty}.offre ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}.offre li{padding-left:28px;position:relative}.offre li::before{content:"";position:absolute;left:0;top:.42em;width:14px;height:14px;border-radius:50%;background:#ffd23f}
+.offre .fort{background:#ffd23f;color:var(--encre);box-shadow:0 5px 0 #c99a10;justify-self:start;flex:none;padding:14px 24px 16px}.offre .fort:active{box-shadow:0 1px 0 #c99a10}
+.questions{max-width:760px;margin:auto;padding:46px 20px 20px}.questions h2{margin-bottom:14px}
+details{border-top:2px solid var(--trait);padding:14px 0}summary{cursor:pointer;font-weight:800;font-size:1.12rem;letter-spacing:-.01em}details p{margin-top:8px;max-width:62ch;color:#3f3b58}
+.pied{max-width:760px;margin:auto;padding:22px 20px 40px;border-top:2px solid var(--trait);color:var(--gris);font-size:.95rem;display:grid;gap:8px}.pied a{color:var(--encre)}
+
+/* L'image prête. */
+dialog{border:0;border-radius:26px;padding:20px;width:min(94vw,440px);max-height:94svh;background:var(--papier);color:var(--encre)}dialog::backdrop{background:rgba(23,21,46,.72)}
+dialog h2{font-size:1.6rem;padding-right:52px}
+#fermer{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:var(--sable);font-weight:800;font-size:1.2rem;line-height:1}
+#apercu{display:block;margin:14px auto;max-width:100%;max-height:56svh;border-radius:16px}#apercu.damier{background:repeating-conic-gradient(#e9e1d2 0 25%,#fff 0 50%) 0 0/26px 26px}
+.rang{display:flex;gap:10px;flex-wrap:wrap}.note{margin-top:12px;font-size:.92rem;color:var(--gris)}.note a{color:var(--encre);font-weight:700}#fait{font-weight:700;margin-top:12px}#fait:empty{display:none}
+
+@media (min-width:900px){
+  .machine{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+  .boutique{position:sticky;top:0;height:100svh;display:flex;flex-direction:column}
+  .enseigne{padding:26px 34px 24px}.enseigne h1{font-size:clamp(2.6rem,4.5vw,4.2rem)}.vitrine{flex:1;height:auto;min-height:240px;--store:62px}.store i:nth-child(n+10){display:block}.rebord{padding:16px 34px 0}#nom{font-size:2rem}
+  .atelier{padding:26px 30px 0;gap:20px}
+  #metiers{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:repeat(8,minmax(0,1fr));grid-auto-columns:auto;margin:0;padding:0;overflow:visible;gap:6px}#metiers button{font-size:clamp(.68rem,.92vw,.86rem);letter-spacing:-.01em;border-radius:14px;padding:5px 0 8px}#metiers i{width:min(100%,64px);height:auto;aspect-ratio:200/235}#couleurs{gap:6px;flex-wrap:nowrap;align-items:center}#couleurs button{flex:0 1 42px;min-width:0;width:auto;height:auto;aspect-ratio:1}#couleurs .origine{flex:none;aspect-ratio:auto;min-height:40px;padding:0 12px 2px}
+  .prendre{margin:0 -30px;padding:12px 30px 18px}
+  .offre{margin-top:0;padding:70px 34px}.offre .w{grid-template-columns:300px 1fr;gap:56px;align-items:center;justify-items:start}
+}
+@media (min-width:900px) and (max-width:1140px){#metiers{grid-template-columns:repeat(6,minmax(0,1fr))}#metiers button{font-size:.78rem}}
+@media (min-width:600px) and (max-width:899px){.store i:nth-child(n+10){display:block}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="machine">
+<div class="boutique">
+<header class="enseigne">
+<h1>Donne une tête à ta boîte</h1>
+<p>Choisis ton métier, écris ton nom, prends l'image. C'est gratuit et sans compte.</p>
+</header>
+<div class="vitrine">
+<div class="store" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<p id="bulle"></p>
+<canvas id="scene" role="img" aria-label="Ta mascotte en 3D"></canvas>
+<button type="button" class="coin" id="parler">L'écouter</button>
+<button type="button" class="coin" id="hasard">Au hasard</button>
+<p id="attente">Elle arrive…</p>
+</div>
+<div class="rebord"><label for="nom">Son nom, sur la plaque</label><input id="nom" maxlength="22" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done"></div>
+</div>
+
+<main class="atelier">
+<fieldset><legend>Ton métier</legend><div id="metiers"></div></fieldset>
+<div><label for="phrase">Ce qu'elle dit à tes clients</label><input id="phrase" maxlength="70" autocomplete="off" enterkeyhint="done"></div>
+<fieldset><legend>Sa couleur</legend><div id="couleurs"></div></fieldset>
+<fieldset><legend>Sa pose</legend><div class="choix" id="poses"></div></fieldset>
+<fieldset><legend>Pour quoi faire</legend><div class="choix" id="formats"></div></fieldset>
+<div class="prendre"><button type="button" class="fort" id="prendre">Prendre l'image</button><button type="button" class="doux" id="lien">Copier son lien</button></div>
+</main>
+</div>
+
+<section class="offre" id="offre" aria-labelledby="oh"><div class="w">
+<video controls playsinline preload="none" poster="a/demo.jpg" src="a/demo.mp4" aria-label="Exemple : 17 secondes, une mascotte présente douze métiers"></video>
+<div class="t">
+<h2 id="oh">Et si elle prenait la parole ?</h2>
+<p>Je fais jouer ta mascotte dans une vidéo de 15 secondes : ton nom, ton message, des décors, une voix et des sous-titres. Elle est prête pour TikTok, Instagram ou l'écran de ta boutique.</p>
+<ul><li>33,06 € en tout sur ComeUp, livrée en 3 jours</li><li>Une retouche comprise</li><li>Ton métier manque ? Je fabrique une mascotte à partir de ton objet, en option</li></ul>
+<a class="fort" href="https://comeup.com/fr/service/576418/creer-une-video-animee-avec-une-mascotte-3d-a-votre-nom-pour-vos-reseaux-sociaux" target="_blank" rel="noopener">Commander ma vidéo</a>
+<p>La voix est une voix de synthèse, et la mise en scène est fabriquée avec l'aide de l'intelligence artificielle.</p>
+</div></div></section>
+
+<section class="questions" aria-labelledby="qh"><h2 id="qh">Avant de t'en servir</h2>
+<details><summary>C'est vraiment gratuit ?</summary><p>Oui. Tu enregistres autant d'images que tu veux, sans compte ni carte bancaire. Une petite ligne en bas de l'image dit où trouver la machine ; elle n'apparaît pas sur la version sans fond.</p></details>
+<details><summary>Je peux m'en servir pour mon commerce ?</summary><p>Oui : réseaux sociaux, site, menu, affiche, carte de visite, publicité payante. Une seule limite : ne la dépose pas comme marque, car d'autres commerces utilisent le même personnage avec leur nom à eux.</p></details>
+<details><summary>Où vont mes informations ?</summary><p>Nulle part. L'image se fabrique dans ton navigateur, et ni ton nom ni ta phrase ne sont envoyés. Si tu copies le lien de ta mascotte, ils sont écrits dedans : ceux qui ont le lien les voient.</p></details>
+<details><summary>Mon métier n'est pas dans la liste</summary><p>Prends la mascotte qui s'en approche et change sa couleur, son nom et sa phrase. Pour un poisson, une guitare ou un vélo, je peux la fabriquer avec la vidéo.</p></details>
+</section>
+<footer class="pied"><p>Outil gratuit d'Automatisation TPE. Aucun cookie, aucune donnée envoyée. <a href="https://ple07.github.io/factures-impayees/mentions-legales.html" rel="nofollow">Mentions légales</a></p><p>Les autres outils : <a href="https://ple07.github.io/factures-impayees/">pénalités de retard et lettres de relance</a>, <a href="https://ple07.github.io/factures-impayees/verifier-facture.html">vérifier ma facture</a>, <a href="https://ple07.github.io/factures-impayees/cout-paperasse.html">coût de la paperasse</a>.</p></footer>
+
+<dialog id="boite" aria-labelledby="bt"><h2 id="bt">Elle est prête</h2><button type="button" id="fermer" aria-label="Fermer">✕</button><img id="apercu" alt=""><div class="rang"><button type="button" class="fort" id="garder">Enregistrer l'image</button><button type="button" class="doux" id="partager" hidden>Partager</button></div><p id="fait" role="status"></p><p class="note">Sur téléphone, tu peux aussi appuyer longtemps sur l'image. Tu la veux en vidéo, avec une voix ? <a id="versoffre" href="#offre">Voir l'offre à 33 €</a></p></dialog>
+<script defer src="a/machine.js"></script>
+</body>
+</html>

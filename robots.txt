@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ma-mascotte.github.io/sitemap.xml
